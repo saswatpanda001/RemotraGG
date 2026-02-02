@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "SuOe3fDyl58=",
+  "success": true,
+  "projectFilePath": "/home/saswat/Documents/remotra-gg1/remotra-gg/src/Remotra.Core/Remotra.Core.csproj",
+  "expectedPackageFiles": [
+    "/home/saswat/.nuget/packages/fluentvalidation/11.11.0/fluentvalidation.11.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

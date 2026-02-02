@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "oMHGNC1inavJkbEyQYg/lZunlikqYCCoEO7kz1rYgQY=",
+  "Source": "Remotra.Api",
+  "BasePath": "_content/Remotra.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

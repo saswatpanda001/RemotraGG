@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="hsr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a855f7"/>
+      <stop offset="100%" style="stop-color:#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#hsr)"/>
+  <text x="100" y="90" text-anchor="middle" font-family="system-ui, sans-serif" font-size="48" font-weight="bold" fill="white">HSR</text>
+  <text x="100" y="130" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="rgba(255,255,255,0.8)">HONKAI: STAR RAIL</text>
+</svg>
